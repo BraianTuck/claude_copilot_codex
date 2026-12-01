@@ -451,6 +451,7 @@ const data = {
 
 const changelog = [
   // { date: "YYYY-MM-DD", entries: [{ tool: "claude", title: "...", body: "...", url: "..." }] }
+  { date: "2026-12-01", entries: [{ tool: "claude", title: "🎬 Growing sweet potatoes with Claude", body: "Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.", url: "https://www.youtube.com/watch?v=v7nvfb1sAMA" }] },
   { date: "2026-11-30", entries: [{ tool: "claude", title: "🎬 Starting a company with Claude", body: "Before you build your startup, ask Claude to argue against it.  Our founder’s playbook splits building a startup into four stages: idea, MVP, launch, and scale. Each one has something to prove before ...", url: "https://www.youtube.com/watch?v=K2IxihMHFZ8" }] },
   { date: "2026-11-24", entries: [{ tool: "claude", title: "🎬 Lessons from building agents on the Claude Platform", body: "Anthropic built the infrastructure behind Claude Managed Agents three times before turning it into a platform for customers. Jess Yan (Product Manager, Claude Managed Agents), Michael Cohen (Member of...", url: "https://www.youtube.com/watch?v=8Aoq6mJeAXI" }] },
   { date: "2026-11-23", entries: [{ tool: "claude", title: "🎬 Explaining Claude’s CRISPR-like discovery", body: "CRISPR started as a strange repeat pattern in bacterial DNA that took years to explain.  Claude recently flagged a similar-looking pattern in viral DNA. Anthropic scientists are now running experiment...", url: "https://www.youtube.com/watch?v=ANcPabMDH14" }] },
