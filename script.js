@@ -451,6 +451,7 @@ const data = {
 
 const changelog = [
   // { date: "YYYY-MM-DD", entries: [{ tool: "claude", title: "...", body: "...", url: "..." }] }
+  { date: "2026-12-09", entries: [{ tool: "claude", title: "🎬 Introducing Explore", body: "Introducing Explore, a new page in Claude for finding artifacts people have made and making your own version. Now in beta.  Browse what others are building with Claude, open anything that catches your...", url: "https://www.youtube.com/watch?v=fUFePz0A2bs" }] },
   { date: "2026-12-03", entries: [{ tool: "claude", title: "🎬 Inside an 83-year-old submarine", body: "Irving and Dwight each served on a diesel submarine. Today, they're docents aboard the USS Pampanito. They made submarinedocent.org with Claude Code to pass on what they know.  You can visit the USS P...", url: "https://www.youtube.com/watch?v=uw9atnMi6oE" }] },
   { date: "2026-12-01", entries: [{ tool: "claude", title: "🎬 Growing sweet potatoes with Claude", body: "Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.", url: "https://www.youtube.com/watch?v=v7nvfb1sAMA" }] },
   { date: "2026-11-30", entries: [{ tool: "claude", title: "🎬 Starting a company with Claude", body: "Before you build your startup, ask Claude to argue against it.  Our founder’s playbook splits building a startup into four stages: idea, MVP, launch, and scale. Each one has something to prove before ...", url: "https://www.youtube.com/watch?v=K2IxihMHFZ8" }] },
